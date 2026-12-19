@@ -1,7 +1,23 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/23eeba5b-a89e-4c0e-8cb9-4791511be57f" /><h1 align="center">Open-source-practice Pull Requests</h1>
 
-## open-source-practice Pull Requests
+<div align="center">
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section --> 
+ 
+[![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square)](#contributors-)
+<a href="https://github.com/recodehive/Opensource-practice/stargazers"><img src="https://img.shields.io/github/stars/recodehive/Opensource-practice" alt="Stars Badge"/></a>
+<a href="https://github.com/recodehive/Opensource-practice/network/members"><img src="https://img.shields.io/github/forks/recodehive/Opensource-practice" alt="Forks Badge"/></a> 
+<a href="https://github.com/recodehive/Opensource-practice/pulls"><img src="https://img.shields.io/github/issues-pr/recodehive/Opensource-practice" alt="Pull Requests Badge"/></a>
+<a href="https://github.com/recodehive/Opensource-practice/issues"><img src="https://img.shields.io/github/issues/recodehive/Opensource-practice" alt="Issues Badge"/></a>
+<a href="https://github.com/recodehive/Opensource-practice/graphs/contributors"><img alt="GitHub contributors" src="https://img.shields.io/github/contributors/recodehive/Opensource-practice?color=2b9348"></a>
+<a href="https://github.com/recodehive/Opensource-practice/blob/master/LICENSE"><img src="https://img.shields.io/github/license/recodehive/Opensource-practice?color=2b9348" alt="License Badge"/></a>
+[![](https://visitcount.itsvg.in/api?id=Opensource-practice&label=Profile%20Views&color=0&icon=5&pretty=true)](https://visitcount.itsvg.in)
+<!-- ALL-CONTRIBUTORS-BADGE:END -->
+This is the all in one place for documentation help regarding the postman challenge.
+</div>
 
-Repository for you to raise a Pull Request to **practice** open-source! 🎉
+Repository for you to raise a Pull Request to **practice** open-source ! 🎉
+
+Learn GithHub from Scratch here: https://recodehive.com/github-tutorials/
 
 ### Add your name to the alphabetical list and, optionally, a link to your GitHub account (in alphabetical order below your letter too)
 
@@ -18,10 +34,11 @@ flowchart LR
 **1. Fork the project:**
 
 - Click the gray <kbd>Fork</kbd> button at the top right of the previous page. This creates your copy of the project and saves it as a new repository in your GitHub account.
-![image](https://github.com/GSSoC24/being-an-GSSoc24/assets/166531702/a50b0ed1-84b6-4254-bd7c-d8dbb2839466)
+![image](/pr_dump/assest/Fork1.png)
+![image](/pr_dump/assest/Fork2.png)
 
-**2. Create a New Branch:**
-
+*2. Create a New Branch:*
+add 
 - On your new repository's page, click the gray main button in the upper left to reveal a dropdown menu.
 - Enter the name of your new branch in the text box. (Branch names usually refer to what is being changed. Example: nameAdd).
   -Click on Create branch <new branch name>, which will automatically take you to your new branch. You can make edits on the main branch, but this may cause issues down the line. The best practice is to create a new branch for each separate issue you work on. That way your main branch remains in sync with Gssoc's main branch.
@@ -45,11 +62,11 @@ You can ask questions by raising an [issue](https://github.com/GSSoC24/being-an-
 **1. Fork the project:**
 
 - Click the gray <kbd>Fork</kbd> button at the top right of the previous page. This creates your copy of the project and saves it as a new repository in your GitHub account.
-![image](https://github.com/GSSoC24/being-an-GSSoc24/assets/166531702/8244b3df-7904-4f07-9447-7962cb504a34)
+![image](/pr_dump/assest/Fork2.png)
 
 **2. Clone this project on your computer:**
 
-- Go to your profile. You will find forked repo named **_open-source-practice_**. go to the repo by clicking on it.
+- Go to your profile. You will find forked repo named **_opensource-practice_**. go to the repo by clicking on it.
 - Click on the green Code button, then either the HTTPS or SSH option, and, click the icon to copy the URL. Now you have a copy of the project. Thus, you can play around with it locally on your computer.
 
 - Run the following commands into a terminal window (Command Prompt, Powershell, Terminal, Bash, ZSH). Do this to download the forked copy of this repository to your computer. 
@@ -94,7 +111,7 @@ You can ask questions by raising an [issue](https://github.com/GSSoC24/being-an-
 **5. Stage your changes:**
 
 ```bash
-  git add README.md
+  git add README.md 
 ```
 
 or
@@ -179,9 +196,24 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z) | [0-9](#0-9) | 
 
 - ### **A**
+- [Amulyakamtam]
+  - [Aman Singh](https://github.com/amanshh)
   - [Aabhirup Paul](https://github.com/paul-abhirup)
+  - [Aaqibhafeez Khan](https://github.com/Aaqibhafeezkhan)
+  - [Alok Vishwakarma](https://github.com/Alokvish04)
+  - [Aniket Singh](https://github.com/ALIVE435)
+  - [Afifa Sadiq](https://github.com/AfifaSadiq)
   - [Anshika Saini](https://github.com/Anshikaa-Saini)
- - 
+  - [Anushree mehta](https://github.com/anushreemehta6)
+  - [Amulya Jain](https://github.com/AmulyaJain2004)
+  - [Adifa Saniya](https://github.com/adifa_7)
+  - [Akshitha](https://github.com/AKSHITHA-CHILUKA)
+  - [Akshaya ](https://github.com/Akshaya1256)
+  - [Akshaya Chinnamgari](https://github.com/AkshayaChinnamgari)
+  - [Amrutha Bysani](https://github.com/AMRUTHA-BYSANI)
+  - [Angelito P. Decatoria III](https://github.com/onetwothird)
+
+
 | [`Back To Top`](#contents) |
 
 - ### **B**
@@ -189,14 +221,17 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
 - ### **C**
-  - 
+ - [Chakrika sai D](https://github.com/CHAKRIKA-SAI-D)
 | [`Back To Top`](#contents) |
 
 - ### **D**
-  - 
+  - [Dipesh Mittal](https://github.com/zeeno2616)
+  
 | [`Back To Top`](#contents) |
 
 - ### **E**
+- [EmilioHulbert](https://github.com/EmilioHulbert)
+- [Exynos](https://github.com/GSS0C24)
   - 
 | [`Back To Top`](#contents) |
 
@@ -205,24 +240,43 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
 - ### **G**
+
+  - [GSOC Website](https://github.com/GSSOC'24)
+
   - [Gssoc](https://github.com/GSS0C24)
+
 | [`Back To Top`](#contents) |
 
 - ### **H**
-  - 
+  - [HacRex](https://github.com/hacrex) 
+  - [Harshitha](https://github.com/Harshitha22594)
+  - [Harsh](https://github.com/Harsh-o4)
+  - [Harshini Perumal](https://github.com/Harshini-2007)
+  - [Hima Varsha Karanam](https://github.com/22wh1a05a8)
+  
 | [`Back To Top`](#contents) |
 
 
 - ### **I**
   - [Inam Yadav](https://github.com/INam1995)
+ - [Isha Katiyar](https://github.com/ishakatiyar06)
+  
 | [`Back To Top`](#contents) |
-
 - ### **J**
+  
+  - [Jisha](https://github.com/Jisha-tr)
+  -[Jared](https://github.com/jjf2009)
+
   - 
-| [`Back To Top`](#contents) |
+
+
+
 
 - ### **K**
-  - 
+  - [Kusum Desai](https://github.com/kusumdesai)
+  - [Keerthi](https://github.com/kusumdesai)
+  - [keerthi pippalla](https://github.com/keerthipippalla)
+
 | [`Back To Top`](#contents) |
 
 - ### **L**
@@ -230,11 +284,25 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
 - ### **M**
-  - 
+
+  - [M.JAHANARA](https://github.com/M-JAHANARA)
+  - [Manvitha Chowtapalii](https://github.com/Manvithach97)
+  - [Monika Agarwal ](https://github.com/monika1281)
+  - [Monojit Pal](https://github.com/Monojit-Pal)
+  - [Mridhu](https://github.com/Jisha-tr)
+  - [Maqsood Hussain](https://github.com/maqsoodhussain)
+    
+
 | [`Back To Top`](#contents) |
 
+
 - ### **N**
-  - 
+  - [Nihar koche ](https://github.com/Niharkoche)
+  - Nikitha Pagadala
+  - [nagasharmada](https://github.com/nagasharmada)
+  - [NCherfaoui](https://github.com/ncherfaoui)
+
+  
 | [`Back To Top`](#contents) |
 
 - ### **O**
@@ -242,8 +310,16 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
  - ### **P**
+ - [Priya Raj](https://github.com/satyam969)
+     - [Piyush Bagde](https://github.com/PiyushBagde)
     - [Prince Gupta](https://github.com/Princegupta101)
- 
+    - [Pratham Vishwakarma](https://github.com/Pratham-Vishwakarma)
+    - [Practclg](https://github.com/Practclg)
+    - [PraveenTVNS](https://github.com/PraveenThota3166)
+    - [P Sreyanshu Anupam](https://github.com/psa21git)
+    - [Prayag Thakur](https://github.com/PrAyAg9)
+    - [Pushpa Vishwakarma](https://github.com/Pushpa472)
+
 | [`Back To Top`](#contents) |
 
 - ### **Q**
@@ -251,16 +327,33 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
 - ### **R**
-  - 
+  - [Reshma Madala](https://github.com/Reshma-Madala)
+  - [Ritesh Sharma](https://github.com/RiteshS1)
+
 | [`Back To Top`](#contents) |
 
  - ### **S**
+    - [Safiullah Korai](https://github.com/Safiullahkorai-786)
+    - [Samar Aanand](https://github.com/SamarAanand)
+    - [Samarasimha Reddy Peyala](https://github.com/samarasimhapeyala)
     - [Sanjay KV](https://github.com/sanjay-kv)
+    - [Sadhvika](https://github.com/Sadhvika55)
+    - [Satya Laxmi Narasimha Murthy](https://github.com/satyalaxminarasimha)
+    - [Siddheya](https://github.com/Asymtode712)
+    - [Sharmila](https://github.com/sharmi4590)
+    - [Shirshendu R Tripathi](https://github.com/ShirshenduR)
+    -[Sandeep Gupta](https://github.com/Sandigupta)(let's do it ✌️)
+    - [Saraswati Chandra](https://github.com/saras-69)
+    - [Sriraam Vairavan](https://github.com/sriraam-vr)
    
+         
 | [`Back To Top`](#contents) |
 
 - ### **T**
-  - 
+  -   [Thanvi Shreya](https://github.com/thanvishreya123)`
+  -   [Test](https://github.com/test)
+  -   [Thanmaya](https://github.com/thanmaya258)
+
 | [`Back To Top`](#contents) |
 
 - ### **U**
@@ -268,7 +361,10 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
 - ### **V**
+  - [VARSHINI](https://github.com/Varshini0703)
+  - [Vishnu Saketh](https://github.com/saketh-exe)
   - 
+  - [VBhanusr](https://github.com/VBhanusr)
 | [`Back To Top`](#contents) |
 
 - ### **W**
@@ -280,13 +376,22 @@ A GitHub conflict is when people make changes to the same area or line in a file
 | [`Back To Top`](#contents) |
 
 - ### **Y**
-  - 
+  - [Yash K. Saini](https://github.com/yashksaini-coder)
+  
 | [`Back To Top`](#contents) |
+  - [Yashvi Goyal](https://github.com/yg2505)
+  
+| [`Back To Top`](#contents) |
+
 
 - ### **Z**
-  - 
+- [Zakariyah Abdulaleem](https://github.com/zakkycrypt01)
+- [Ziad (Kix)](https://github.com/ziadkix) - Discord bot developer (discord.js, Node.js), building cybersecurity skills
+- [Zubaida Sehnaz](https://github.com/Zubaida0113) - Building Data Science skills
+
 | [`Back To Top`](#contents) |
+
 ## Our Pledge
 
-We take participation in our community as a harassment-free experience for everyone and we pledge to act in ways to contribute to an open, welcoming, diverse and inclusive community.
-
+We take participation in our community as a harassment-free experience for everyone and we pledge to act in ways to contribute to an open, welcoming, diverse and inclusive community. 
+ 
